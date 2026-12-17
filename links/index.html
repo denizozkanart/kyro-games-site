@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kyro Games | Play our games</title>
+<meta name="description" content="Cozy puzzle games by Kyro Games. Free on iPhone, iPad and Android.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Kyro Games">
+<meta property="og:title" content="Kyro Games | Play our games">
+<meta property="og:description" content="Cozy puzzle games. Free on iPhone, iPad and Android.">
+<meta property="og:image" content="https://kyrogames.com.tr/img/og.jpg">
+<meta property="og:url" content="https://kyrogames.com.tr/links/">
+<link rel="canonical" href="https://kyrogames.com.tr/links/">
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f2a;--panel:#171d40;--text:#f4f5fb;--dim:#a7adc9;--orange:#ff9f1c;--line:rgba(244,245,251,.09)}
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(120% 60% at 50% 0%,#1d2560 0%,var(--bg) 60%);color:var(--text);
+ font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+main{max-width:480px;margin:0 auto;padding:34px 16px 40px}
+.head{text-align:center;margin-bottom:21px}
+.head img{width:89px;height:89px;border-radius:24px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.head h1{font-size:28px;font-weight:900;margin-top:13px}
+.head p{color:var(--dim);font-weight:700;font-size:15px;margin-top:5px}
+.game{display:flex;align-items:center;gap:13px;background:var(--panel);border:1px solid var(--line);
+ border-radius:20px;padding:10px 13px 10px 10px;margin-top:13px;text-decoration:none;color:var(--text);
+ transition:transform .15s}
+.game:active{transform:scale(.98)}
+.game img{width:64px;height:64px;border-radius:15px;flex:none}
+.game b{display:block;font-size:18px;font-weight:900}
+.game span{display:block;color:var(--dim);font-size:13px;font-weight:700;margin-top:2px}
+.game i{margin-left:auto;flex:none;font-style:normal;background:var(--orange);color:#1a1300;font-weight:900;
+ font-size:14px;padding:8px 13px;border-radius:999px}
+.site{display:block;text-align:center;margin-top:21px;padding:14px;border-radius:20px;border:1px solid var(--line);
+ color:var(--text);text-decoration:none;font-weight:800}
+.social{display:flex;justify-content:center;gap:21px;margin-top:21px}
+.social a{color:var(--dim);font-weight:800;font-size:14px;text-decoration:none}
+footer{text-align:center;color:var(--dim);font-size:12px;margin-top:26px;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+<div class="head">
+ <img src="/kyro.png" alt="Kyro Games">
+ <h1>Kyro Games</h1>
+ <p>Cozy puzzle games · Free on iPhone, iPad &amp; Android</p>
+</div>
+
+<a class="game" data-g="moonpaw-manor" href="/go/moonpaw-manor/"><img src="/img/moonpaw-icon.png" alt=""><div><b>Moonpaw Manor</b><span>Cat match-3 in Istanbul</span></div><i>Play</i></a>
+<a class="game" data-g="snowball-rescue" href="/go/snowball-rescue/"><img src="/img/snowball-icon.png" alt=""><div><b>Snowball Rescue</b><span>Festive block shooter · Android</span></div><i>Play</i></a>
+<a class="game" data-g="cube-crew" href="/go/cube-crew/"><img src="/img/cubecrew-icon-v2.png" alt=""><div><b>Cube Crew</b><span>Sort, stack, build</span></div><i>Play</i></a>
+<a class="game" data-g="fuse-rush" href="/go/fuse-rush/"><img src="/img/fuserush-icon.png" alt=""><div><b>Fuse Rush</b><span>Untangle the rope, save Nugget</span></div><i>Play</i></a>
+<a class="game" data-g="blast-build" href="/go/blast-build/"><img src="/img/blastbuild-icon-v2.png" alt=""><div><b>Blast &amp; Build</b><span>Aim, blast, build</span></div><i>Play</i></a>
+<a class="game" data-g="voxel-orbit" href="/go/voxel-orbit/"><img src="/img/voxelorbit-icon-v3.png" alt=""><div><b>Voxel Orbit</b><span>Spin the sculpture, pop the cubes</span></div><i>Play</i></a>
+<a class="game" data-g="chonk-out" href="/go/chonk-out/"><img src="/img/chonkout-icon.png" alt=""><div><b>Chonk Out</b><span>Slide the chonky cats out</span></div><i>Play</i></a>
+
+<a class="site" href="/">All games &amp; news · kyrogames.com.tr</a>
+<div class="social">
+ <a href="https://www.instagram.com/kyrogames.official/">Instagram</a>
+ <a href="https://www.tiktok.com/@kyrogames.official">TikTok</a>
+ <a href="https://www.youtube.com/@kyrogames.official">YouTube</a>
+</div>
+<footer>© 2026 Kyro Games · Balıkesir, Türkiye</footer>
+</main>
+<script>
+// Pass the traffic source (?s=ig / tt / yt / fb) on to the store links.
+(function(){var s=new URLSearchParams(location.search).get("s");if(!s)return;
+document.querySelectorAll("a.game").forEach(function(a){a.href=a.getAttribute("href")+"?s="+encodeURIComponent(s)})})();
+</script>
+</body>
+</html>

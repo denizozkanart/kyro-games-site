@@ -2,12 +2,12 @@ BEGIN:VCARD
 VERSION:3.0
 N:Özkan;Deniz;;;
 FN:Deniz Özkan
-ORG:Kyro Games
-TITLE:3D/Game Artist & Solo Developer
-EMAIL;TYPE=INTERNET:deniz@kyrogames.com.tr
-URL:https://denizozkanart.github.io/kyro-games-site/kit/
+ORG:Kyro Games Yazılım A.Ş.
+TITLE:Founder & Game Artist
+EMAIL;TYPE=INTERNET,WORK:support@kyrogames.com.tr
+URL:https://kyrogames.com.tr/kit/
 URL:https://www.linkedin.com/in/denizozkanart/
 URL:https://www.artstation.com/denizozkan
-ADR;TYPE=WORK:;;;Istanbul;;;Türkiye
-NOTE:Met at Mobidictum Conference 2026. Voxel Orbit / Chonk Out / Moonpaw Manor (iOS). 3D art, store creatives, ad videos.
+ADR;TYPE=WORK:;;;Balıkesir;;;Türkiye
+NOTE:Kyro Games: 7 mobile puzzle games on iOS and Android - Voxel Orbit / Chonk Out / Moonpaw Manor / Cube Crew / Fuse Rush / Blast & Build / Snowball Rescue. 3D art, store creatives, ad videos.
 END:VCARD
